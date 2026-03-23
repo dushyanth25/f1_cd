@@ -16,6 +16,6 @@ spec:
     spec:
       containers:
       - name: f1-container
-        image: dushyanth25/gitops-demo:1   # ✅ correct
+        image: dushyanth25/gitops-demo:15
         ports:
         - containerPort: 80
